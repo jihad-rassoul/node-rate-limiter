@@ -1,0 +1,1 @@
+{"description":"Limitador de requisições por IP com janela deslizante, sem dependências","engines":{"node":">=18"},"license":"MIT","main":"rateLimiter.js","name":"node-rate-limiter","scripts":{"start":"node server.js","test":"node test.js"},"version":"1.0.0"}
